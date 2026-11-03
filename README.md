@@ -1,5 +1,7 @@
 # Herdr Focus to Hover
 
+![Herdr Focus to Hover: the pane under the pointer gets the keyboard](social.png)
+
 Focus follows the mouse in the [Herdr](https://herdr.dev) desktop app. With a tab split into several panes, the pane under the pointer gets the keyboard: move the mouse to another pane and type, no click needed. It works like `follow_mouse` in Hyprland (and Omarchy), `focus_follows_mouse` in kitty and `pane_focus_follows_mouse` in WezTerm.
 
 - **At once.** The pane gets the keyboard as soon as the pointer moves into it, like Hyprland. Give it a `delay` if you'd rather have the pointer rest for a moment first (see below).

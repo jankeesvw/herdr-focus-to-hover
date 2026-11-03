@@ -1,0 +1,126 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="640" viewBox="0 0 1280 640">
+  <defs>
+    <radialGradient id="glow-green" cx="1080" cy="40" r="620" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#9bd36a" stop-opacity="0.13"/>
+      <stop offset="1" stop-color="#9bd36a" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow-blue" cx="120" cy="640" r="560" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#4a72b0" stop-opacity="0.14"/>
+      <stop offset="1" stop-color="#4a72b0" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="12" cy="12" r="1" fill="#ffffff" fill-opacity="0.05"/>
+    </pattern>
+    <filter id="window-shadow" x="-20%" y="-20%" width="140%" height="150%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="22"/>
+      <feOffset dy="18"/>
+      <feComponentTransfer><feFuncA type="linear" slope="0.55"/></feComponentTransfer>
+      <feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="focus-glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="14"/>
+    </filter>
+    <filter id="pointer-shadow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="3"/>
+      <feOffset dx="2" dy="4"/>
+      <feComponentTransfer><feFuncA type="linear" slope="0.6"/></feComponentTransfer>
+      <feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <linearGradient id="trail" x1="452" y1="452" x2="880" y2="248" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#9bd36a" stop-opacity="0"/>
+      <stop offset="1" stop-color="#9bd36a" stop-opacity="0.85"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1280" height="640" fill="#0e1013"/>
+  <rect width="1280" height="640" fill="url(#glow-blue)"/>
+  <rect width="1280" height="640" fill="url(#glow-green)"/>
+  <rect width="1280" height="640" fill="url(#dots)"/>
+
+  <!-- Window -->
+  <g filter="url(#window-shadow)">
+    <rect x="200" y="70" width="880" height="500" rx="16" fill="#15171b" stroke="#2b2e35" stroke-width="1.5"/>
+  </g>
+
+  <!-- Tab bar -->
+  <rect x="216" y="80" width="132" height="24" rx="7" fill="#23262c"/>
+  <rect x="226" y="87" width="10" height="10" rx="3" fill="#d9825b"/>
+  <rect x="244" y="88" width="70" height="8" rx="4" fill="#5a606a"/>
+  <rect x="362" y="88" width="64" height="8" rx="4" fill="#353940"/>
+  <rect x="980" y="88" width="20" height="8" rx="4" fill="#2f3339"/>
+  <rect x="1010" y="88" width="54" height="8" rx="4" fill="#2f3339"/>
+
+  <!-- Left pane -->
+  <g>
+    <rect x="212" y="118" width="420" height="440" rx="10" fill="#121418" stroke="#2a2d33" stroke-width="1.5"/>
+    <line x1="213" y1="148" x2="631" y2="148" stroke="#24272d" stroke-width="1"/>
+    <rect x="224" y="127" width="12" height="12" rx="3" fill="#3a3f47"/>
+    <rect x="244" y="129" width="54" height="8" rx="4" fill="#4a4f58"/>
+    <rect x="306" y="129" width="120" height="8" rx="4" fill="#2c3036"/>
+    <rect x="232" y="172" width="58" height="8" rx="4" fill="#4c7d68"/>
+    <rect x="298" y="172" width="130" height="8" rx="4" fill="#3f7f8c"/>
+    <rect x="436" y="172" width="10" height="8" rx="4" fill="#3f7f8c"/>
+    <rect x="232" y="196" width="250" height="8" rx="4" fill="#353940"/>
+    <rect x="232" y="214" width="196" height="8" rx="4" fill="#353940"/>
+    <rect x="232" y="232" width="282" height="8" rx="4" fill="#353940"/>
+    <rect x="232" y="256" width="58" height="8" rx="4" fill="#4c7d68"/>
+    <rect x="298" y="256" width="92" height="8" rx="4" fill="#3f7f8c"/>
+    <rect x="232" y="280" width="140" height="8" rx="4" fill="#6b5a3a"/>
+    <rect x="380" y="280" width="168" height="8" rx="4" fill="#353940"/>
+    <rect x="232" y="298" width="210" height="8" rx="4" fill="#353940"/>
+    <rect x="232" y="316" width="120" height="8" rx="4" fill="#353940"/>
+    <rect x="232" y="340" width="58" height="8" rx="4" fill="#4c7d68"/>
+    <rect x="298" y="337" width="9" height="15" rx="1.5" fill="none" stroke="#5a606a" stroke-width="1.5"/>
+  </g>
+
+  <!-- Bottom right pane -->
+  <g>
+    <rect x="642" y="343" width="426" height="215" rx="10" fill="#121418" stroke="#2a2d33" stroke-width="1.5"/>
+    <line x1="643" y1="373" x2="1067" y2="373" stroke="#24272d" stroke-width="1"/>
+    <rect x="654" y="352" width="12" height="12" rx="3" fill="#3a3f47"/>
+    <rect x="674" y="354" width="44" height="8" rx="4" fill="#4a4f58"/>
+    <rect x="726" y="354" width="96" height="8" rx="4" fill="#2c3036"/>
+    <rect x="662" y="397" width="58" height="8" rx="4" fill="#4c7d68"/>
+    <rect x="728" y="397" width="110" height="8" rx="4" fill="#3f7f8c"/>
+    <rect x="662" y="421" width="230" height="8" rx="4" fill="#353940"/>
+    <rect x="662" y="439" width="176" height="8" rx="4" fill="#353940"/>
+    <rect x="662" y="457" width="268" height="8" rx="4" fill="#353940"/>
+    <rect x="662" y="481" width="58" height="8" rx="4" fill="#4c7d68"/>
+    <rect x="728" y="478" width="9" height="15" rx="1.5" fill="none" stroke="#5a606a" stroke-width="1.5"/>
+  </g>
+
+  <!-- Top right pane: has the keyboard -->
+  <rect x="642" y="118" width="426" height="215" rx="10" fill="none" stroke="#9bd36a" stroke-width="6" stroke-opacity="0.55" filter="url(#focus-glow)"/>
+  <g>
+    <rect x="642" y="118" width="426" height="215" rx="10" fill="#14171a" stroke="#9bd36a" stroke-width="2"/>
+    <line x1="643" y1="148" x2="1067" y2="148" stroke="#24272d" stroke-width="1"/>
+    <rect x="654" y="127" width="12" height="12" rx="3" fill="#9bd36a"/>
+    <rect x="674" y="129" width="62" height="8" rx="4" fill="#d6dae0"/>
+    <rect x="744" y="129" width="104" height="8" rx="4" fill="#3a3f47"/>
+    <rect x="662" y="172" width="58" height="8" rx="4" fill="#5fa47f"/>
+    <rect x="728" y="172" width="150" height="8" rx="4" fill="#4fa3b3"/>
+    <rect x="662" y="196" width="244" height="8" rx="4" fill="#40454d"/>
+    <rect x="662" y="214" width="188" height="8" rx="4" fill="#40454d"/>
+    <rect x="662" y="232" width="214" height="8" rx="4" fill="#40454d"/>
+    <rect x="662" y="256" width="58" height="8" rx="4" fill="#5fa47f"/>
+    <rect x="728" y="256" width="72" height="8" rx="4" fill="#4fa3b3"/>
+    <rect x="808" y="252" width="9" height="15" rx="1.5" fill="#e6e9ee"/>
+  </g>
+
+  <!-- Where the pointer came from -->
+  <g transform="translate(424 418) scale(2.3)" opacity="0.28">
+    <path d="M0 0 L0 23 L5.6 17.6 L9.4 26.4 L13.4 24.7 L9.7 16 L17 16 Z" fill="none" stroke="#c9ced6" stroke-width="0.9" stroke-linejoin="round"/>
+  </g>
+  <path d="M 452 452 C 580 462, 720 320, 890 248" fill="none" stroke="url(#trail)" stroke-width="3" stroke-linecap="round" stroke-dasharray="0.1 11"/>
+
+  <!-- Hover ripple -->
+  <circle cx="900" cy="236" r="22" fill="#9bd36a" fill-opacity="0.14" stroke="#9bd36a" stroke-opacity="0.75" stroke-width="1.8"/>
+  <circle cx="900" cy="236" r="42" fill="none" stroke="#9bd36a" stroke-opacity="0.32" stroke-width="1.6"/>
+  <circle cx="900" cy="236" r="64" fill="none" stroke="#9bd36a" stroke-opacity="0.13" stroke-width="1.5"/>
+
+  <!-- Pointer -->
+  <g transform="translate(900 236) scale(2.3)" filter="url(#pointer-shadow)">
+    <path d="M0 0 L0 23 L5.6 17.6 L9.4 26.4 L13.4 24.7 L9.7 16 L17 16 Z" fill="#ffffff" stroke="#0d0f12" stroke-width="1.1" stroke-linejoin="round"/>
+  </g>
+</svg>
